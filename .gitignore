@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.tsbuildinfo
+
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+.claude/
+
+# Local-only release runbook (not part of the published/distributed package)
+RELEASE.md
+
+# npm auth — reads token from $NPM_TOKEN; never commit a literal token
+.npmrc

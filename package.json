@@ -1,0 +1,44 @@
+{
+  "name": "paperclip-adapter-external",
+  "version": "0.1.0",
+  "description": "External Agent adapter for Paperclip — cost-safe no-op/webhook wake with full instruction-bundle + local-JWT authoring capabilities. Zero core changes.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aronprins/paperclipai-adapter-external.git"
+  },
+  "keywords": [
+    "paperclip",
+    "paperclip-adapter",
+    "agent",
+    "external-agent"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "paperclip": {
+    "adapterUiParser": "1.0.0"
+  },
+  "exports": {
+    ".": "./dist/index.js",
+    "./server": "./dist/server/index.js",
+    "./ui-parser": "./dist/ui-parser.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "dependencies": {
+    "@paperclipai/adapter-utils": "^2026.529.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
